@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stonehenge Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="title">
+        <h1>Stonehenge</h1>
+        <p class="subtitle">Strategy Board Game</p>
+      </div>
+
+      <div class="controls">
+        <label>Side
+          <input id="sideInput" type="number" min="1" max="5" value="1" />
+        </label>
+
+        <label class="switch">
+          <input id="aiToggle" type="checkbox" />
+          <span class="slider"></span>
+          <span class="switchLabel">Play vs AI</span>
+        </label>
+
+        <button id="newBtn" class="btn">New Game</button>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <section class="board-panel">
+        <div id="boardWrap" class="board-wrap"></div>
+
+        <div class="legend">
+          <div class="dot x"></div><span>P1</span>
+          <div class="dot o"></div><span>P2</span>
+        </div>
+      </section>
+
+      <aside class="info-panel">
+        <div class="card">
+          <h3>Status</h3>
+          <div id="status" class="status">Click “New Game” to begin.</div>
+        </div>
+
+        <div class="card">
+          <h3>Possible Moves</h3>
+          <div id="moves" class="moves">—</div>
+        </div>
+
+        <div class="card small">
+          <h4>Tips</h4>
+          <ul>
+            <li>Click highlighted hexes to play.</li>
+            <li>Turn on AI to let Python choose moves.</li>
+            <li>Side 1–2 recommended for demos.</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      Stonehenge Game © 2025
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
